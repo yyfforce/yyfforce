@@ -1,7 +1,7 @@
 {
-  "citations": 1302,
-  "citations_5y": 1165,
-  "hindex": 20,
+  "citations": 1303,
+  "citations_5y": 1166,
+  "hindex": 21,
   "hindex_5y": 19,
   "i10index": 30,
   "i10index_5y": 28,
@@ -31,8 +31,8 @@
       "title": "Room temperature giant in-plane anomalous Hall effect in TbMn6Sn6",
       "year": "2026",
       "venue": "National Science Review, nwag727, 2026",
-      "doi": "10.1093/nsr/nwag727",
-      "url": "https://doi.org/10.1093/nsr/nwag727"
+      "doi": null,
+      "url": "https://scholar.google.com/citations?user=Wc_-IPYAAAAJ&hl=en"
     },
     {
       "title": "Origin and hole-density dependence of the intrinsic spin Hall conductivity in inorganic halide perovskites",
@@ -42,5 +42,5 @@
       "url": "https://scholar.google.com/citations?user=Wc_-IPYAAAAJ&hl=en"
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }
